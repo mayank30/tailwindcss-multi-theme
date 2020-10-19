@@ -17,14 +17,19 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "prebuild": "rimraf dist",
-    "build": "webpack",
+    "build": "node init && webpack",
     "semantic-release": "semantic-release"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/estevanmaito/tailwindcss-multi-theme.git"
   },
-  "keywords": ["tailwind", "theme", "dark", "multi"],
+  "keywords": [
+    "tailwind",
+    "theme",
+    "dark",
+    "multi"
+  ],
   "author": "Estevan Maito <ejmaito@gmail.com>",
   "license": "MIT",
   "bugs": {
@@ -70,6 +75,6 @@
     }
   },
   "peerDependencies": {
-    "tailwindcss": "1.4.6"
+    "tailwindcss": "^1.4.6"
   }
 }
