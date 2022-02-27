@@ -3,3 +3,4 @@ coverage
 dist
 examples/**/style.css
 examples/**/tailwind.output.css
+config.bat
